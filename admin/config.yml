@@ -1,9 +1,10 @@
 locale: es
 backend:
   name: github
+  auth_endpoint: auth
   repo: mauricaudmi-cmd/rm-desarrollos
   branch: main
-  base_url: https://REEMPLAZAR-PROXY-OAUTH
+  base_url: https://rm-login.mauricaudmi.workers.dev
 publish_mode: simple
 media_folder: fotos
 public_folder: /rm-desarrollos/fotos
