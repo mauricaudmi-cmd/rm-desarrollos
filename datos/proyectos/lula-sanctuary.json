@@ -1,0 +1,133 @@
+{
+ "orden": 4,
+ "slug": "lula-sanctuary",
+ "nombre": "Lula Sanctuary",
+ "nombre_corto": "Lula Sanctuary",
+ "titulo_pagina": "Lula Sanctuary | Terrenos residenciales en Francisco Uh May, Tulum",
+ "descripcion_google": "Terrenos residenciales dentro de un santuario natural en Francisco Uh May, Tulum. Casa club, pádel, centro holístico y mercado orgánico. Pida información por WhatsApp.",
+ "titulo_linea1": "Lula",
+ "titulo_linea2": "Sanctuary",
+ "subtitulo": "Terrenos residenciales dentro de un santuario natural, en Francisco Uh May, Tulum. Para invertir hoy y construir su casa mañana.",
+ "foto_principal": "https://lulasanctuary.com/_next/image?url=%2Fimages%2Famenities%2F01-casa-club-trasera.jpg&w=1920&q=75",
+ "etiquetas": [
+  "Terrenos residenciales",
+  "Casa club y pádel",
+  "Tulum, Quintana Roo"
+ ],
+ "texto_boton": "Quiero información de Lula Sanctuary",
+ "mensaje_whatsapp": "Hola, vi la página de Lula Sanctuary en Tulum y quiero información de los terrenos.",
+ "cifras": [],
+ "galeria_kick": "Así se ve",
+ "galeria_titulo": "El proyecto",
+ "galeria": [
+  {
+   "imagen": "https://lulasanctuary.com/_next/image?url=%2Fimages%2Famenities%2F03-casa-club-fachada-lateral.webp&w=1920&q=75",
+   "pie": "Casa club, fachada lateral"
+  },
+  {
+   "imagen": "https://lulasanctuary.com/_next/image?url=%2Fimages%2Famenities%2F02-sanah.jpg&w=1920&q=75",
+   "pie": "Sanah"
+  },
+  {
+   "imagen": "https://lulasanctuary.com/_next/image?url=%2Fimages%2Fhome%2Fcasa-tipo.png&w=1920&q=75",
+   "pie": "Casa tipo (render)"
+  },
+  {
+   "imagen": "https://lulasanctuary.com/_next/image?url=%2Fimages%2Fhome%2Frender-03.webp&w=1920&q=75",
+   "pie": "La selva del terreno"
+  }
+ ],
+ "detalle_kick": "Qué incluye",
+ "detalle_titulo": "Amenidades",
+ "detalle": [
+  {
+   "titulo": "Casa club",
+   "items": [
+    "Albercas",
+    "Gimnasio",
+    "Biblioteca",
+    "Cine al aire libre"
+   ]
+  },
+  {
+   "titulo": "Deporte y bienestar",
+   "items": [
+    "Cancha de pádel",
+    "Carril de nado",
+    "Centro holístico",
+    "Temazcal y áreas de yoga"
+   ]
+  },
+  {
+   "titulo": "Comunidad",
+   "items": [
+    "Parques privados",
+    "Club infantil",
+    "Mercado orgánico"
+   ]
+  }
+ ],
+ "planos": [],
+ "extra": {
+  "titulo": "Cuidamos la selva",
+  "texto": "Despejamos el terreno a mano, con herramientas tradicionales. Medimos los árboles para decidir cuáles se quedan como dosel verde y cuáles se aprovechan para bajareque."
+ },
+ "mapa_busqueda": "Francisco Uh May, Tulum, Quintana Roo",
+ "mapa_texto": "Francisco Uh May, Tulum, Quintana Roo",
+ "enlace": {
+  "texto": "Ver el sitio de Lula Sanctuary",
+  "url": "https://lulasanctuary.com/"
+ },
+ "preguntas": [
+  {
+   "pregunta": "¿Qué se vende en Lula Sanctuary?",
+   "respuesta": "Terrenos residenciales dentro de un santuario natural, en Francisco Uh May, Tulum."
+  },
+  {
+   "pregunta": "¿Qué amenidades tiene?",
+   "respuesta": "Casa club con albercas, gimnasio, biblioteca y cine al aire libre; cancha de pádel y carril de nado; centro holístico, temazcal y áreas de yoga; parques privados, club infantil y mercado orgánico."
+  }
+ ],
+ "cotizador": [
+  {
+   "pregunta": "¿Qué le interesa?",
+   "prefijo": "Me interesa",
+   "opciones": [
+    "Un terreno para construir",
+    "Un terreno para invertir",
+    "Ver la casa club y amenidades",
+    "Quiero ver opciones"
+   ]
+  },
+  {
+   "pregunta": "¿Para qué lo quiere?",
+   "prefijo": "Lo quiero para",
+   "opciones": [
+    "Vivir",
+    "Invertir",
+    "Rentar",
+    "Vivir e invertir"
+   ]
+  },
+  {
+   "pregunta": "¿Qué presupuesto tiene en mente?",
+   "prefijo": "Presupuesto aproximado",
+   "opciones": [
+    "Menos de $2 millones",
+    "De $2 a $4 millones",
+    "Más de $4 millones",
+    "Prefiero verlo con un asesor"
+   ]
+  },
+  {
+   "pregunta": "¿Cuándo quiere avanzar?",
+   "prefijo": "Quiero avanzar",
+   "opciones": [
+    "Ya, estoy listo",
+    "En 1 a 3 meses",
+    "Estoy comparando",
+    "Solo quiero información"
+   ]
+  }
+ ]
+}

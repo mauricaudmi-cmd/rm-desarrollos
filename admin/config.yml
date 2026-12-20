@@ -1,0 +1,115 @@
+locale: es
+backend:
+  name: github
+  repo: mauricaudmi-cmd/rm-desarrollos
+  branch: main
+  base_url: https://REEMPLAZAR-PROXY-OAUTH
+publish_mode: simple
+media_folder: fotos
+public_folder: /rm-desarrollos/fotos
+site_url: https://mauricaudmi-cmd.github.io/rm-desarrollos/
+display_url: https://mauricaudmi-cmd.github.io/rm-desarrollos/
+collections:
+  - name: sitio
+    label: Datos generales
+    files:
+      - name: sitio
+        label: Contacto y preguntas comunes
+        file: datos/sitio.json
+        fields:
+          - {label: "WhatsApp (con 52, sin signos)", name: whatsapp, widget: string}
+          - {label: "Teléfono (como se ve)", name: telefono_texto, widget: string}
+          - {label: "Teléfono (con +52, sin espacios)", name: telefono_tel, widget: string}
+          - {label: Dirección, name: direccion, widget: string}
+          - {label: Correo, name: correo, widget: string}
+          - label: Preguntas que salen en todos los proyectos
+            name: preguntas_comunes
+            widget: list
+            fields:
+              - {label: Pregunta, name: pregunta, widget: string}
+              - {label: Respuesta, name: respuesta, widget: text}
+  - name: proyectos
+    label: Proyectos
+    label_singular: Proyecto
+    folder: datos/proyectos
+    extension: json
+    format: json
+    create: false
+    delete: false
+    identifier_field: nombre
+    slug: "{{slug}}"
+    fields:
+      - {label: "Orden en la lista", name: orden, widget: number}
+      - {label: "Dirección de la página (no cambiar)", name: slug, widget: string, hint: "No lo cambie: es parte del link."}
+      - {label: Nombre, name: nombre, widget: string}
+      - {label: "Nombre corto", name: nombre_corto, widget: string}
+      - {label: "Título en Google", name: titulo_pagina, widget: string}
+      - {label: "Descripción en Google", name: descripcion_google, widget: text}
+      - {label: "Título grande, línea 1", name: titulo_linea1, widget: string}
+      - {label: "Título grande, línea 2", name: titulo_linea2, widget: string}
+      - {label: Subtítulo, name: subtitulo, widget: text}
+      - {label: "Foto principal", name: foto_principal, widget: image, choose_url: true}
+      - {label: "Etiquetas debajo del título", name: etiquetas, widget: list, field: {label: Etiqueta, name: etiqueta, widget: string}}
+      - {label: "Texto del botón de WhatsApp", name: texto_boton, widget: string}
+      - {label: "Mensaje que llega por WhatsApp", name: mensaje_whatsapp, widget: text}
+      - label: "Cifras (ej. 76 departamentos)"
+        name: cifras
+        widget: list
+        required: false
+        fields:
+          - {label: Número, name: valor, widget: string}
+          - {label: Texto, name: texto, widget: string}
+      - {label: "Galería: texto chico", name: galeria_kick, widget: string, required: false}
+      - {label: "Galería: título", name: galeria_titulo, widget: string, required: false}
+      - label: Galería de fotos
+        name: galeria
+        widget: list
+        required: false
+        fields:
+          - {label: Foto, name: imagen, widget: image, choose_url: true}
+          - {label: "Pie de foto", name: pie, widget: string}
+      - {label: "Detalle: texto chico", name: detalle_kick, widget: string}
+      - {label: "Detalle: título", name: detalle_titulo, widget: string}
+      - label: "Detalle (amenidades, servicios)"
+        name: detalle
+        widget: list
+        fields:
+          - {label: Título del grupo, name: titulo, widget: string}
+          - {label: Elementos, name: items, widget: list, field: {label: Elemento, name: elemento, widget: string}}
+      - label: Planos
+        name: planos
+        widget: list
+        required: false
+        fields:
+          - {label: Imagen, name: imagen, widget: image, choose_url: true}
+          - {label: Nombre, name: nombre, widget: string}
+      - label: "Bloque extra"
+        name: extra
+        widget: object
+        required: false
+        fields:
+          - {label: Título, name: titulo, widget: string}
+          - {label: Texto, name: texto, widget: text}
+      - {label: "Mapa: qué buscar", name: mapa_busqueda, widget: string}
+      - {label: "Mapa: texto de ubicación", name: mapa_texto, widget: string}
+      - label: "Enlace al sitio del proyecto"
+        name: enlace
+        widget: object
+        required: false
+        fields:
+          - {label: Texto, name: texto, widget: string}
+          - {label: Link, name: url, widget: string}
+      - label: "Preguntas frecuentes de este proyecto"
+        name: preguntas
+        widget: list
+        required: false
+        fields:
+          - {label: Pregunta, name: pregunta, widget: string}
+          - {label: Respuesta, name: respuesta, widget: text}
+      - label: "Cotizador (4 preguntas)"
+        name: cotizador
+        widget: list
+        fields:
+          - {label: Pregunta, name: pregunta, widget: string}
+          - {label: "Cómo se lee en el mensaje (ej. Me interesa)", name: prefijo, widget: string}
+          - {label: Opciones, name: opciones, widget: list, field: {label: Opción, name: opcion, widget: string}}

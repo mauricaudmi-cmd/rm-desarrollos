@@ -1,0 +1,192 @@
+{
+ "orden": 1,
+ "slug": "mina",
+ "nombre": "M.I.N.A",
+ "nombre_corto": "M.I.N.A",
+ "titulo_pagina": "M.I.N.A | Departamentos en Temozón Centro, Mérida",
+ "descripcion_google": "76 departamentos en Temozón Centro, Mérida, con coworking, alberca en la azotea y carga para autos eléctricos. Pida información por WhatsApp.",
+ "titulo_linea1": "M.I.N.A",
+ "titulo_linea2": "Temozón Centro",
+ "subtitulo": "76 departamentos en cuatro niveles, en Temozón Centro, Mérida. Con coworking, alberca en la azotea y locales comerciales en planta baja.",
+ "foto_principal": "https://static.wixstatic.com/media/c27c41_a655fe5d457a4019b83a0df6f187e298~mv2.jpg",
+ "etiquetas": [
+  "76 departamentos",
+  "3 tipos desde 39 m²",
+  "Alberca en la azotea"
+ ],
+ "texto_boton": "Quiero información de M.I.N.A",
+ "mensaje_whatsapp": "Hola, vi la página de M.I.N.A en Temozón y quiero información.",
+ "cifras": [
+  {
+   "valor": "76",
+   "texto": "departamentos"
+  },
+  {
+   "valor": "4",
+   "texto": "niveles"
+  },
+  {
+   "valor": "3",
+   "texto": "tipos: 39, 44 y 65 m²"
+  },
+  {
+   "valor": "2",
+   "texto": "modelos por cada tipo"
+  }
+ ],
+ "galeria_kick": "Así se ve",
+ "galeria_titulo": "El proyecto",
+ "galeria": [
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_59424324043b49368a5170c494ee2d09~mv2.png",
+   "pie": "Fachada lateral"
+  },
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_200fdf0c517a49eb9b1293a0bc936a7c~mv2.jpg",
+   "pie": "Fachada con vegetación"
+  },
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_880d9e8d8390442aa1788b50d5fa79ae~mv2.png",
+   "pie": "Tipo A · 39 m²"
+  },
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_23cf6ff6f2854c8cb736251878a97b7a~mv2.png",
+   "pie": "Tipo B · 44 m²"
+  },
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_8ad274793d4042539d5ccd5b1eb809f6~mv2.png",
+   "pie": "Tipo C · 65 m²"
+  },
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_213448be1b7640c1922b539da321bed7~mv2.png",
+   "pie": "Acabados"
+  }
+ ],
+ "detalle_kick": "Qué incluye",
+ "detalle_titulo": "Amenidades y servicios",
+ "detalle": [
+  {
+   "titulo": "Planta baja",
+   "items": [
+    "Locales comerciales",
+    "Recepción",
+    "Elevador",
+    "2 espacios de carga para autos eléctricos",
+    "Estación de bicicletas",
+    "Pet park",
+    "Estacionamiento y bodegas"
+   ]
+  },
+  {
+   "titulo": "Nivel 1",
+   "items": [
+    "Coworking",
+    "Sala de juntas",
+    "Cava de vinos",
+    "Sala de entretenimiento",
+    "Bar",
+    "Cocina familiar",
+    "Terraza multiusos"
+   ]
+  },
+  {
+   "titulo": "Azotea",
+   "items": [
+    "Alberca",
+    "Bar y asador",
+    "Área de hamacas",
+    "Regaderas"
+   ]
+  },
+  {
+   "titulo": "Servicios",
+   "items": [
+    "Acceso controlado",
+    "Estacionamiento de visitas",
+    "Recepción de paquetes",
+    "2 elevadores y 2 escaleras"
+   ]
+  }
+ ],
+ "planos": [
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_d205154fea5341b698e8a2a7b259b2e5~mv2.jpg",
+   "nombre": "Planta baja"
+  },
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_7e9cee8438a442d0ad093e2077c6ae5d~mv2.png",
+   "nombre": "Nivel 1"
+  },
+  {
+   "imagen": "https://static.wixstatic.com/media/c27c41_fb125a76a4e54a80a9770ccf12ee2256~mv2.png",
+   "nombre": "Azotea"
+  }
+ ],
+ "extra": null,
+ "mapa_busqueda": "Temozón Centro, Mérida, Yucatán",
+ "mapa_texto": "Temozón Centro, Mérida, Yucatán",
+ "enlace": {
+  "texto": "Ver el sitio de M.I.N.A",
+  "url": "https://www.minatemozon.com/"
+ },
+ "preguntas": [
+  {
+   "pregunta": "¿Qué tipos de departamento hay?",
+   "respuesta": "Hay tres tipos: A de 39 m², B de 44 m² y C de 65 m². Cada tipo tiene dos modelos distintos."
+  },
+  {
+   "pregunta": "¿Tiene alberca y coworking?",
+   "respuesta": "Sí. El coworking está en el nivel 1 y la alberca en la azotea, junto con bar, asador y área de hamacas."
+  },
+  {
+   "pregunta": "¿Se pueden cargar autos eléctricos?",
+   "respuesta": "Sí, hay 2 espacios de carga para autos eléctricos en planta baja."
+  },
+  {
+   "pregunta": "¿Hay locales comerciales?",
+   "respuesta": "Sí, el proyecto tiene locales comerciales en planta baja."
+  }
+ ],
+ "cotizador": [
+  {
+   "pregunta": "¿Qué tipo le interesa?",
+   "prefijo": "Me interesa",
+   "opciones": [
+    "Tipo A · 39 m²",
+    "Tipo B · 44 m²",
+    "Tipo C · 65 m²",
+    "Quiero ver todas las opciones"
+   ]
+  },
+  {
+   "pregunta": "¿Para qué lo quiere?",
+   "prefijo": "Lo quiero para",
+   "opciones": [
+    "Vivir",
+    "Invertir",
+    "Rentar",
+    "Vivir e invertir"
+   ]
+  },
+  {
+   "pregunta": "¿Qué presupuesto tiene en mente?",
+   "prefijo": "Presupuesto aproximado",
+   "opciones": [
+    "Menos de $2 millones",
+    "De $2 a $4 millones",
+    "Más de $4 millones",
+    "Prefiero verlo con un asesor"
+   ]
+  },
+  {
+   "pregunta": "¿Cuándo quiere avanzar?",
+   "prefijo": "Quiero avanzar",
+   "opciones": [
+    "Ya, estoy listo",
+    "En 1 a 3 meses",
+    "Estoy comparando",
+    "Solo quiero información"
+   ]
+  }
+ ]
+}

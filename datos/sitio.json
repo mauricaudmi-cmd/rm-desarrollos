@@ -1,0 +1,25 @@
+{
+ "whatsapp": "529993154340",
+ "telefono_texto": "999 315 4340",
+ "telefono_tel": "+529993154340",
+ "direccion": "Calle 1G #257 x 36 y 38, Colonia Campestre, 97120, Mérida, Yucatán",
+ "correo": "ventas@rmdesarrollos.com.mx",
+ "preguntas_comunes": [
+  {
+   "pregunta": "¿Cómo pido información?",
+   "respuesta": "Toque el botón de WhatsApp o conteste las cuatro preguntas de esta página y se arma su mensaje. Un asesor de RM le responde."
+  },
+  {
+   "pregunta": "¿Me pueden mandar precios y formas de pago?",
+   "respuesta": "Sí. Los precios y la disponibilidad cambian, por eso se los mandamos actualizados por WhatsApp o por llamada."
+  },
+  {
+   "pregunta": "¿Puedo visitar el proyecto?",
+   "respuesta": "Escríbanos y le decimos cómo agendar una visita."
+  },
+  {
+   "pregunta": "¿Dónde están sus oficinas?",
+   "respuesta": "Calle 1G #257 x 36 y 38, Colonia Campestre, 97120, Mérida, Yucatán."
+  }
+ ]
+}

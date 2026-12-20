@@ -1,0 +1,94 @@
+{
+ "orden": 2,
+ "slug": "parque-tixpehual",
+ "nombre": "Parque Tixpehual",
+ "nombre_corto": "Parque Tixpehual",
+ "titulo_pagina": "Parque Tixpehual | Proyecto en preventa en Mérida",
+ "descripcion_google": "Parque Tixpehual, proyecto en preventa en Mérida. Pida información y disponibilidad por WhatsApp.",
+ "titulo_linea1": "Parque",
+ "titulo_linea2": "Tixpehual",
+ "subtitulo": "Proyecto en preventa en Mérida. Escríbanos y le mandamos la información disponible.",
+ "foto_principal": "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg",
+ "etiquetas": [
+  "Preventa en Mérida",
+  "Información por WhatsApp",
+  "Atención directa con RM"
+ ],
+ "texto_boton": "Quiero información de Parque Tixpehual",
+ "mensaje_whatsapp": "Hola, vi la página de Parque Tixpehual y quiero información.",
+ "cifras": [],
+ "galeria_kick": "",
+ "galeria_titulo": "",
+ "galeria": [],
+ "detalle_kick": "Qué le mandamos",
+ "detalle_titulo": "Información al momento",
+ "detalle": [
+  {
+   "titulo": "Del proyecto",
+   "items": [
+    "La información disponible del proyecto",
+    "Disponibilidad actual"
+   ]
+  },
+  {
+   "titulo": "Para avanzar",
+   "items": [
+    "Cómo apartar en preventa",
+    "Cómo agendar una visita"
+   ]
+  }
+ ],
+ "planos": [],
+ "extra": null,
+ "mapa_busqueda": "Tixpehual, Yucatán",
+ "mapa_texto": "Tixpehual, Yucatán",
+ "enlace": null,
+ "preguntas": [
+  {
+   "pregunta": "¿En qué etapa está?",
+   "respuesta": "Está en preventa en Mérida. Escríbanos y le mandamos la información disponible."
+  }
+ ],
+ "cotizador": [
+  {
+   "pregunta": "¿Qué quiere saber primero?",
+   "prefijo": "Quiero saber",
+   "opciones": [
+    "Disponibilidad",
+    "Cómo apartar",
+    "Ubicación",
+    "Agendar una visita"
+   ]
+  },
+  {
+   "pregunta": "¿Para qué lo quiere?",
+   "prefijo": "Lo quiero para",
+   "opciones": [
+    "Vivir",
+    "Invertir",
+    "Rentar",
+    "Vivir e invertir"
+   ]
+  },
+  {
+   "pregunta": "¿Qué presupuesto tiene en mente?",
+   "prefijo": "Presupuesto aproximado",
+   "opciones": [
+    "Menos de $2 millones",
+    "De $2 a $4 millones",
+    "Más de $4 millones",
+    "Prefiero verlo con un asesor"
+   ]
+  },
+  {
+   "pregunta": "¿Cuándo quiere avanzar?",
+   "prefijo": "Quiero avanzar",
+   "opciones": [
+    "Ya, estoy listo",
+    "En 1 a 3 meses",
+    "Estoy comparando",
+    "Solo quiero información"
+   ]
+  }
+ ]
+}

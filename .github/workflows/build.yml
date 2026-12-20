@@ -1,0 +1,18 @@
+name: Reconstruir páginas de RM
+on:
+  push:
+    branches: [main]
+    paths: ['datos/**', '_build/**']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 _build/build_landings.py
+      - run: |
+          git config user.name "RM panel"
+          git config user.email "noreply@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Reconstruir páginas de RM" && git push)

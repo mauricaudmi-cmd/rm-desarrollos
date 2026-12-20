@@ -1,0 +1,97 @@
+{
+ "orden": 3,
+ "slug": "maria-tulum",
+ "nombre": "María Tulum",
+ "nombre_corto": "María Tulum",
+ "titulo_pagina": "María Tulum | Desarrollo en preventa en Tulum",
+ "descripcion_google": "María Tulum, un nuevo estilo de vida en Tulum. Desarrollo en preventa. Pida información y disponibilidad por WhatsApp.",
+ "titulo_linea1": "María",
+ "titulo_linea2": "Tulum",
+ "subtitulo": "Un nuevo estilo de vida en Tulum. Desarrollo en preventa, pensado para quien busca vivir o invertir en la Riviera Maya.",
+ "foto_principal": "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2.png",
+ "etiquetas": [
+  "Preventa en Tulum",
+  "Para vivir o invertir",
+  "Información por WhatsApp"
+ ],
+ "texto_boton": "Quiero información de María Tulum",
+ "mensaje_whatsapp": "Hola, vi la página de María Tulum y quiero información.",
+ "cifras": [],
+ "galeria_kick": "",
+ "galeria_titulo": "",
+ "galeria": [],
+ "detalle_kick": "Qué le mandamos",
+ "detalle_titulo": "Información al momento",
+ "detalle": [
+  {
+   "titulo": "Del proyecto",
+   "items": [
+    "La información disponible del proyecto",
+    "Disponibilidad actual"
+   ]
+  },
+  {
+   "titulo": "Para avanzar",
+   "items": [
+    "Cómo apartar en preventa",
+    "Cómo agendar una visita"
+   ]
+  }
+ ],
+ "planos": [],
+ "extra": null,
+ "mapa_busqueda": "20.203659,-87.4520828",
+ "mapa_texto": "Tulum, Quintana Roo",
+ "enlace": {
+  "texto": "Ver María Tulum en Instagram",
+  "url": "https://www.instagram.com/tulum_maria/"
+ },
+ "preguntas": [
+  {
+   "pregunta": "¿En qué etapa está?",
+   "respuesta": "Está en preventa en Tulum. Escríbanos y le mandamos la información disponible."
+  }
+ ],
+ "cotizador": [
+  {
+   "pregunta": "¿Qué quiere saber primero?",
+   "prefijo": "Quiero saber",
+   "opciones": [
+    "Disponibilidad",
+    "Cómo apartar",
+    "Ubicación",
+    "Agendar una visita"
+   ]
+  },
+  {
+   "pregunta": "¿Para qué lo quiere?",
+   "prefijo": "Lo quiero para",
+   "opciones": [
+    "Vivir",
+    "Invertir",
+    "Rentar",
+    "Vivir e invertir"
+   ]
+  },
+  {
+   "pregunta": "¿Qué presupuesto tiene en mente?",
+   "prefijo": "Presupuesto aproximado",
+   "opciones": [
+    "Menos de $2 millones",
+    "De $2 a $4 millones",
+    "Más de $4 millones",
+    "Prefiero verlo con un asesor"
+   ]
+  },
+  {
+   "pregunta": "¿Cuándo quiere avanzar?",
+   "prefijo": "Quiero avanzar",
+   "opciones": [
+    "Ya, estoy listo",
+    "En 1 a 3 meses",
+    "Estoy comparando",
+    "Solo quiero información"
+   ]
+  }
+ ]
+}
