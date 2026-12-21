@@ -93,5 +93,52 @@
     "Solo quiero información"
    ]
   }
+ ],
+ "recorrido_kick": "Recorrido",
+ "recorrido_titulo": "Conozca María Tulum",
+ "recorrido_foto": "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2.png",
+ "recorrido": [
+  {
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1,
+   "titulo": "Un nuevo estilo de vida en Tulum",
+   "texto": "Baje con el scroll y recorra el proyecto."
+  },
+  {
+   "x": 0.18,
+   "y": 0.5,
+   "zoom": 2.3,
+   "titulo": "Fachada con textura natural",
+   "texto": "Paneles de aspecto natural que dan carácter al edificio."
+  },
+  {
+   "x": 0.69,
+   "y": 0.53,
+   "zoom": 2.4,
+   "titulo": "Terraza con barandal de cristal",
+   "texto": "Espacios abiertos con vista y luz natural."
+  },
+  {
+   "x": 0.61,
+   "y": 0.79,
+   "zoom": 2.6,
+   "titulo": "Acceso al proyecto",
+   "texto": "La entrada lleva el nombre de María Tulum."
+  },
+  {
+   "x": 0.88,
+   "y": 0.74,
+   "zoom": 2.3,
+   "titulo": "Rodeado de vegetación",
+   "texto": "Plantas tropicales alrededor del edificio."
+  },
+  {
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": 1,
+   "titulo": "María Tulum",
+   "texto": "Escríbanos y le mandamos la información disponible."
+  }
  ]
 }

@@ -28,7 +28,8 @@ for j in sorted(_js,key=lambda j:j.get('orden',99)):
       extra=((j['extra'].get('titulo',''),j['extra'].get('texto','')) if j.get('extra') else None),
       map_q=j['mapa_busqueda'],map_lbl=j['mapa_texto'],
       link=((j['enlace']['texto'],j['enlace']['url']) if j.get('enlace') else None),
-      quiz=[(x['pregunta'],x['prefijo'],x['opciones']) for x in j['cotizador']]))
+      quiz=[(x['pregunta'],x['prefijo'],x['opciones']) for x in j['cotizador']],
+      rec=(j.get('recorrido') or []),rec_foto=j.get('recorrido_foto') or '',rec_titulo=j.get('recorrido_titulo') or 'Recorrido',rec_kick=j.get('recorrido_kick') or 'Recorrido'))
 
 ICON = 'https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png'
 
@@ -130,6 +131,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-bet
 @keyframes pulse2{0%{box-shadow:0 8px 26px #0008,0 0 0 0 #25D36688}70%,100%{box-shadow:0 8px 26px #0008,0 0 0 16px #25D36600}}
 @media(max-width:760px){.hero:after{background:linear-gradient(180deg,#0D191655 0%,#0D191600 28%,#0D191600 38%,#0D191699 58%,#0D1916e8 84%,#0D1916 100%)}.chips span{background:#0D1916aa}.hero h1 span{text-shadow:0 2px 20px #0D1916cc}.hero p.sub{text-shadow:0 1px 12px #0D1916}.top .r a.back{display:none}.facts{grid-template-columns:repeat(2,1fr)}.facts div:nth-child(2){border-right:0}.facts div:nth-child(odd){padding-left:0}.facts div:nth-child(even){padding-left:18px}.facts div:nth-child(-n+2){border-bottom:1px solid #ffffff22}.loc{grid-template-columns:1fr}.hero .cta .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1 span{transform:none}.hero .bg{transform:none}}
+.rec{position:relative;height:calc(100svh + var(--n)*80vh)}
+.rec-stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#06100d;perspective:1400px}
+.rec-tilt{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.rec-img{position:absolute;left:0;top:0;width:4032px;height:3024px;max-width:none;transform-origin:0 0;will-change:transform}
+.rec-shade{position:absolute;inset:0;background:linear-gradient(180deg,#0D191688 0%,#0D191600 28%,#0D191600 55%,#0D1916ee 100%);pointer-events:none}
+.rec-head{position:absolute;left:0;right:0;top:86px;z-index:3}
+.rec-head h2{font-size:clamp(34px,5vw,64px);text-shadow:0 3px 24px #000a}
+.rec-cap{position:absolute;left:0;right:0;bottom:70px;z-index:3;pointer-events:none}
+.rec-cap .c{position:absolute;left:0;bottom:0;max-width:520px;opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rec-cap .c.on{opacity:1;transform:none}
+.rec-cap h3{font-size:clamp(26px,3.6vw,44px);font-stretch:62%;font-weight:800;text-transform:uppercase;line-height:.95;text-shadow:0 3px 20px #000c}
+.rec-cap p{margin-top:8px;font-size:18px;text-shadow:0 2px 14px #000d}
+.rec-dots{position:absolute;right:clamp(16px,3vw,40px);top:50%;transform:translateY(-50%);z-index:3;display:flex;flex-direction:column;gap:10px}
+.rec-dots i{width:9px;height:9px;border-radius:50%;background:#ffffff55;transition:all .3s}
+.rec-dots i.on{background:var(--cenote);transform:scale(1.5)}
+.rec-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;font-size:14px;color:#ffffffcc;animation:hint 2s ease-in-out infinite;transition:opacity .4s}
+@keyframes hint{50%{transform:translate(-50%,6px)}}
+@media(max-width:700px){.rec-cap{bottom:60px}.rec-head{top:76px}}
+@media(prefers-reduced-motion:reduce){.rec{height:auto}.rec-stage{position:relative;height:auto;perspective:none}.rec-tilt,.rec-shade,.rec-dots,.rec-hint{display:none}.rec-head{position:relative;top:0;padding:30px 0 10px}.rec-cap{position:relative;bottom:0;padding-bottom:30px}.rec-cap .c{position:relative;opacity:1;transform:none;margin-bottom:18px}}
 """
 
 WA_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.9 2.100c.1.200.1.400 0 .5l-.4.600c-.2.200-.3.400-.1.700.2.300.8 1.300 1.700 2.100 1.100 1 2 1.300 2.300 1.400.3.100.5.100.6-.1l.9-1.100c.2-.2.400-.2.600-.1l2 1c.3.100.5.200.5.400.1.100.1.600-.1 1.200z"/></svg>'
@@ -160,6 +180,25 @@ def build(p):
     o.append('<div class="cta"><a class="btn pulse" href="%s" target="_blank" rel="noopener">%s %s</a><a class="btn call" href="tel:%s">Llamar al %s</a></div></div></div>' % (wa(p['msg']), WA_SVG, h(p['cta']), PHONE_TEL, PHONE_TXT))
     if p.get('facts'):
         o.append('<div class="wrap"><div class="facts">%s</div></div>' % ''.join('<div><b>%s</b><small>%s</small></div>' % (h(a), h(b)) for a, b in p['facts']))
+    if p.get('rec') and p.get('rec_foto'):
+        n = len(p['rec'])
+        o.append('<section class="rec" style="--n:%d" id="recorrido"><div class="rec-stage"><div class="rec-tilt" id="rt"><img class="rec-img" id="ri" src="%s" alt="%s" width="4032" height="3024" decoding="async"></div><div class="rec-shade"></div>' % (n, h(p['rec_foto']), h(p['name'])))
+        o.append('<div class="wrap rec-head"><div class="kick">%s</div><h2 class="cond">%s</h2></div>' % (h(p['rec_kick']), h(p['rec_titulo'])))
+        o.append('<div class="wrap rec-cap">%s</div>' % ''.join('<div class="c"><h3>%s</h3><p>%s</p></div>' % (h(k.get('titulo','')), h(k.get('texto',''))) for k in p['rec']))
+        o.append('<div class="rec-dots">%s</div><div class="rec-hint" id="rh">Siga bajando</div></div></section>' % ('<i></i>' * n))
+        o.append('<script>const REC=%s;' % json.dumps([[float(k.get('x',.5)), float(k.get('y',.5)), float(k.get('zoom',1))] for k in p['rec']]))
+        o.append(r"""
+(function(){const sec=document.getElementById('recorrido'),st=sec.querySelector('.rec-stage'),im=document.getElementById('ri'),tl=document.getElementById('rt'),caps=[...sec.querySelectorAll('.c')],dots=[...sec.querySelectorAll('.rec-dots i')],hint=document.getElementById('rh');
+const IW=4032,IH=3024;let sw,sh,base,K=[];
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function lay(){sw=st.clientWidth;sh=st.clientHeight;base=Math.max(sw/IW,sh/IH);K=REC.map(([x,y,z])=>{const s=base*z;let tx=sw/2-x*IW*s,ty=sh/2-y*IH*s;tx=Math.min(0,Math.max(sw-IW*s,tx));ty=Math.min(0,Math.max(sh-IH*s,ty));return[tx,ty,s]})}
+function upd(){const r=sec.getBoundingClientRect(),tot=sec.offsetHeight-st.offsetHeight,p=Math.min(1,Math.max(0,-r.top/tot)),n=K.length;if(n<2)return;const f=p*(n-1),i=Math.min(n-2,Math.floor(f)),u=ease(f-i),a=K[i],b=K[i+1];
+const tx=a[0]+(b[0]-a[0])*u,ty=a[1]+(b[1]-a[1])*u,s=a[2]+(b[2]-a[2])*u;im.style.transform='translate3d('+tx+'px,'+ty+'px,0) scale('+s+')';
+const dir=(b[0]-a[0])>=0?1:-1,w=Math.sin(u*Math.PI);tl.style.transform='rotateY('+(dir*w*5)+'deg) rotateX('+(w*2.5)+'deg)';
+const act=Math.round(f);caps.forEach((c,k)=>c.classList.toggle('on',k===act));dots.forEach((d,k)=>d.classList.toggle('on',k===act));hint.style.opacity=p>.03?0:1}
+lay();upd();addEventListener('resize',()=>{lay();upd()});addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+})();
+</script>""")
     # galeria
     if p['gal']:
         o.append('<section style="padding-bottom:20px"><div class="wrap"><div class="kick">%s</div><h2 class="cond">%s</h2></div>' % (h(p['gal_kick']), h(p['gal_title'])))

@@ -69,6 +69,20 @@ collections:
         fields:
           - {label: Foto, name: imagen, widget: image, choose_url: true}
           - {label: "Pie de foto", name: pie, widget: string}
+      - {label: "Recorrido: texto chico", name: recorrido_kick, widget: string, required: false}
+      - {label: "Recorrido: título", name: recorrido_titulo, widget: string, required: false}
+      - {label: "Recorrido: foto grande (la cámara se mueve sobre ella)", name: recorrido_foto, widget: image, choose_url: true, required: false}
+      - label: "Recorrido: paradas de la cámara"
+        name: recorrido
+        widget: list
+        required: false
+        hint: "x y y van de 0 a 1 (0.5 es el centro de la foto). Zoom: 1 es la foto completa, 2.5 es acercarse."
+        fields:
+          - {label: Título, name: titulo, widget: string}
+          - {label: Texto, name: texto, widget: string}
+          - {label: "Posición horizontal x (0 a 1)", name: x, widget: number, value_type: float, min: 0, max: 1}
+          - {label: "Posición vertical y (0 a 1)", name: y, widget: number, value_type: float, min: 0, max: 1}
+          - {label: "Zoom (1 a 4)", name: zoom, widget: number, value_type: float, min: 1, max: 4}
       - {label: "Detalle: texto chico", name: detalle_kick, widget: string}
       - {label: "Detalle: título", name: detalle_titulo, widget: string}
       - label: "Detalle (amenidades, servicios)"
