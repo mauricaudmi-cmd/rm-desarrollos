@@ -30,7 +30,7 @@ for j in sorted(_js,key=lambda j:j.get('orden',99)):
       link=((j['enlace']['texto'],j['enlace']['url']) if j.get('enlace') else None),
       quiz=[(x['pregunta'],x['prefijo'],x['opciones']) for x in j['cotizador']]))
 
-ICON = 'https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png'
+ICON = '../favicon.svg'
 
 CSS = r"""
 :root{--selva:#0D1916;--selva2:#14251F;--piedra:#E8E7E1;--marmol:#D6CBB2;--cenote:#38C2BA;--tinta:#0D1916;--w:'Archivo',system-ui,sans-serif}
