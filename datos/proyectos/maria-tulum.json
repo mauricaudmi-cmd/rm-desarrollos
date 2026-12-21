@@ -3,14 +3,14 @@
  "slug": "maria-tulum",
  "nombre": "María Tulum",
  "nombre_corto": "María Tulum",
- "titulo_pagina": "María Tulum | Desarrollo en preventa en Tulum",
- "descripcion_google": "María Tulum, un nuevo estilo de vida en Tulum. Desarrollo en preventa. Pida información y disponibilidad por WhatsApp.",
+ "titulo_pagina": "María Tulum | Desarrollo en venta en Tulum",
+ "descripcion_google": "María Tulum, un nuevo estilo de vida en Tulum. Desarrollo en venta. Pida información y disponibilidad por WhatsApp.",
  "titulo_linea1": "María",
  "titulo_linea2": "Tulum",
- "subtitulo": "Un nuevo estilo de vida en Tulum. Desarrollo en preventa, pensado para quien busca vivir o invertir en la Riviera Maya.",
+ "subtitulo": "Un nuevo estilo de vida en Tulum. Desarrollo en venta, pensado para quien busca vivir o invertir en la Riviera Maya.",
  "foto_principal": "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2.png",
  "etiquetas": [
-  "Preventa en Tulum",
+  "En venta en Tulum",
   "Para vivir o invertir",
   "Información por WhatsApp"
  ],
@@ -33,7 +33,7 @@
   {
    "titulo": "Para avanzar",
    "items": [
-    "Cómo apartar en preventa",
+    "Cómo apartar",
     "Cómo agendar una visita"
    ]
   }
@@ -49,7 +49,7 @@
  "preguntas": [
   {
    "pregunta": "¿En qué etapa está?",
-   "respuesta": "Está en preventa en Tulum. Escríbanos y le mandamos la información disponible."
+   "respuesta": "Está en venta en Tulum. Escríbanos y le mandamos la información disponible."
   }
  ],
  "cotizador": [

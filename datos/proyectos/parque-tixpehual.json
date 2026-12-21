@@ -3,14 +3,14 @@
  "slug": "parque-tixpehual",
  "nombre": "Parque Tixpehual",
  "nombre_corto": "Parque Tixpehual",
- "titulo_pagina": "Parque Tixpehual | Proyecto en preventa en Mérida",
- "descripcion_google": "Parque Tixpehual, proyecto en preventa en Mérida. Pida información y disponibilidad por WhatsApp.",
+ "titulo_pagina": "Parque Tixpehual | Proyecto en venta en Mérida",
+ "descripcion_google": "Parque Tixpehual, proyecto en venta en Mérida. Pida información y disponibilidad por WhatsApp.",
  "titulo_linea1": "Parque",
  "titulo_linea2": "Tixpehual",
- "subtitulo": "Proyecto en preventa en Mérida. Escríbanos y le mandamos la información disponible.",
+ "subtitulo": "Proyecto en venta en Mérida. Escríbanos y le mandamos la información disponible.",
  "foto_principal": "https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg",
  "etiquetas": [
-  "Preventa en Mérida",
+  "En venta en Mérida",
   "Información por WhatsApp",
   "Atención directa con RM"
  ],
@@ -33,7 +33,7 @@
   {
    "titulo": "Para avanzar",
    "items": [
-    "Cómo apartar en preventa",
+    "Cómo apartar",
     "Cómo agendar una visita"
    ]
   }
@@ -46,7 +46,7 @@
  "preguntas": [
   {
    "pregunta": "¿En qué etapa está?",
-   "respuesta": "Está en preventa en Mérida. Escríbanos y le mandamos la información disponible."
+   "respuesta": "Está en venta en Mérida. Escríbanos y le mandamos la información disponible."
   }
  ],
  "cotizador": [
