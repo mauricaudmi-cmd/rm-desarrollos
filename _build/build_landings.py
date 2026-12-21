@@ -2,7 +2,7 @@
 # Genera una landing por proyecto de RM Desarrollos en /home/claude/climas/rm-desarrollos/<slug>/index.html
 import os, json, html
 
-LOGO = 'https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/rmlogoblancocuadrado.png'
+LOGO = '../logo.svg'
 W = 'https://static.wixstatic.com/media/c27c41_'
 L = 'https://lulasanctuary.com/_next/image?url=%2Fimages%2F'
 RM = 'https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/'
