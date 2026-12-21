@@ -428,7 +428,6 @@ document.querySelectorAll('.rail a').forEach(a=>a.addEventListener('click',()=>s
 const Q=[
  {q:'¿Qué le interesa?',k:'Me interesa',o:['Un departamento en Mérida','Un departamento en Tulum','Un terreno en Tulum','Todavía no sé, quiero ver opciones']},
  {q:'¿Para qué lo quiere?',k:'Lo quiero para',o:['Vivir','Invertir','Rentar','Las dos: vivir e invertir']},
- {q:'¿Qué presupuesto tiene en mente?',k:'Presupuesto aproximado',o:['Menos de $2 millones','De $2 a $4 millones','Más de $4 millones','Prefiero verlo con un asesor']},
  {q:'¿Cuándo quiere avanzar?',k:'Quiero avanzar',o:['Ya, estoy listo','En 1 a 3 meses','Estoy comparando','Solo quiero información']}
 ];
 const quiz=document.getElementById('quiz');let step=0,ans=[];
@@ -439,7 +438,7 @@ function draw(){
     document.getElementById('rs').onclick=()=>{step=0;ans=[];draw()};return;
   }
   const c=Q[step];
-  quiz.innerHTML='<div class="qbar"><i style="width:'+((step+1)/4*100)+'%"></i></div><div class="qstep"><h3>'+c.q+'</h3><div class="opts">'+c.o.map(o=>'<button>'+o+'</button>').join('')+'</div>'+(step?'<button class="back" id="bk">Volver</button>':'')+'</div>';
+  quiz.innerHTML='<div class="qbar"><i style="width:'+((step+1)/Q.length*100)+'%"></i></div><div class="qstep"><h3>'+c.q+'</h3><div class="opts">'+c.o.map(o=>'<button>'+o+'</button>').join('')+'</div>'+(step?'<button class="back" id="bk">Volver</button>':'')+'</div>';
   quiz.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{ans[step]=b.textContent;step++;draw()});
   const bk=document.getElementById('bk');if(bk)bk.onclick=()=>{step--;draw()};
 }
