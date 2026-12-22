@@ -224,3 +224,8 @@ for p in P:
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(build(p))
     print('ok', p['slug'])
+
+# version 2 (/v2/): si falla no afecta a la version anterior
+import runpy
+try: runpy.run_path(os.path.join(_HERE,'build_v2.py'))
+except Exception as e: print('v2 no se genero:',e)
