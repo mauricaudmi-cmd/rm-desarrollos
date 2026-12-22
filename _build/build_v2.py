@@ -48,15 +48,15 @@ h2{font-size:clamp(36px,5vw,76px)}h3{font-size:clamp(26px,2.600vw,40px)}
 .lk{font-weight:700;border-bottom:2px solid var(--acc);padding-bottom:2px}.lk:hover{color:var(--acc)}
 .bts{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center}
 /* cabecera */
-.top{position:sticky;top:0;z-index:40;background:#f3f4f1f2}
+.top{position:sticky;top:0;z-index:40;background:var(--bg)}
 .top .w{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
 .brand svg{height:32px;width:auto}
 .top nav{display:flex;gap:30px;font-size:16px;font-weight:600}.top nav a:hover{color:var(--acc)}
 .top .btn{min-height:44px;padding:8px 18px;font-size:16px}
 /* inicio */
 .h0{padding-top:clamp(18px,3vw,44px)}
-.h0 .t{display:grid;grid-template-columns:1.500fr 1fr;gap:24px 5vw;align-items:end;padding-bottom:clamp(22px,2.600vw,40px)}
-.h0 h1{font-size:clamp(40px,6vw,96px)}
+.h0 .t{display:grid;grid-template-columns:1.750fr 1fr;gap:24px 5vw;align-items:end;padding-bottom:clamp(22px,2.600vw,40px)}
+.h0 h1{font-size:clamp(40px,5.300vw,92px)}
 .h0 .t p{color:var(--soft);font-size:clamp(17px,1.350vw,20px);margin-bottom:20px;max-width:44ch}
 .cuts{position:relative;overflow:hidden;height:clamp(330px,56svh,680px);background:var(--deep)}
 .cuts .r{position:absolute;inset:0 -90px;display:flex;gap:8px;background:var(--bg)}
@@ -78,7 +78,7 @@ h2{font-size:clamp(36px,5vw,76px)}h3{font-size:clamp(26px,2.600vw,40px)}
 /* 360 */
 .m3{background:var(--deep);color:#EEF0EB}.m3 .lead{color:#b9c4bd}
 .m3 .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,110px);align-items:center;margin-top:clamp(36px,5vw,72px)}
-.ring{position:relative;max-width:540px;width:100%;margin-inline:auto}.ring svg{width:100%;transform:rotate(-90deg)}
+.ring{position:relative;max-width:450px;width:100%;margin-inline:auto}.ring svg{width:100%;transform:rotate(-90deg)}
 .ring path{fill:none;stroke:#ffffff2b;stroke-width:13;transition:stroke .4s;cursor:pointer}.ring path.on{stroke:var(--mar)}
 .ring div{position:absolute;inset:20%;display:grid;place-content:center;text-align:center;font-size:clamp(22px,2.500vw,36px);font-weight:600;letter-spacing:-.03em;line-height:1.080}
 .st button{display:flex;gap:18px;width:100%;text-align:left;padding:13px 0;border-bottom:1px solid #ffffff26;font-size:clamp(18px,1.600vw,23px);font-weight:600;color:#a3b0a9;transition:color .3s}.st span{width:1.200em;font-variant-numeric:tabular-nums}.st button.on,.st button:hover{color:#fff}.st button.on span{color:var(--mar)}
@@ -112,7 +112,7 @@ h2{font-size:clamp(36px,5vw,76px)}h3{font-size:clamp(26px,2.600vw,40px)}
 .fg{display:grid;grid-template-columns:1fr 1.600fr;gap:30px clamp(24px,5vw,80px)}
 .ot{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}.ot img{width:100%;aspect-ratio:4/3;object-fit:cover}.ot b{display:block;font-size:22px;margin-top:12px;letter-spacing:-.02em}.ot span{color:var(--soft)}.ot a:hover b{color:var(--acc)}
 footer{padding-block:36px 48px;border-top:1px solid var(--line);color:var(--soft);font-size:16px}footer .w{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}footer a{text-decoration:underline;text-underline-offset:3px}
-.fab{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;gap:10px;transition:transform .35s}.fab .btn.o{display:none}
+.fab{display:none}
 dialog{border:0;padding:0;background:none;max-width:94vw;max-height:94vh;margin:auto}dialog::backdrop{background:#0b1512ee}dialog img{max-width:94vw;max-height:86vh;background:#fff}dialog button{color:#fff;font-weight:700;min-height:44px;padding:0 6px}
 /* entrada: las tres barras del logo abren la pagina */
 #in{position:fixed;inset:0;z-index:99;overflow:hidden;cursor:pointer}#in i{position:absolute;top:-2%;height:104%;width:36%;background:var(--deep);transform:skewX(-31deg);animation:op .75s cubic-bezier(.75,0,.2,1) forwards}
@@ -129,7 +129,7 @@ dialog{border:0;padding:0;background:none;max-width:94vw;max-height:94vh;margin:
  .ring{max-width:320px}.bl{gap:24px 12px}.bl figure,.bl figure:nth-child(-n+2){grid-column:span 3}.bl img,.bl figure:nth-child(-n+2) img{aspect-ratio:1}.bl figcaption{font-size:16px}
  .ph1{min-height:0}.ph1 .pic{order:-1;height:42svh;min-height:280px;transform:none;margin:0}.ph1 .pic img{left:0;width:100%;transform:none}.ph1 .tx{padding:26px var(--px) 44px}
  .nu{grid-template-columns:1fr 1fr}.nu div{padding:16px 8px 16px 0}.ga{grid-template-columns:1fr}.ga figure:first-child:nth-last-child(odd) img{aspect-ratio:3/2}.ot{grid-template-columns:1fr}
- .fab{left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bg);box-shadow:0 -1px 0 var(--line)}.fab .btn{flex:1}.fab .btn.o{display:inline-flex;flex:0 0 38%}.fab.hide{transform:translateY(110%)}
+ .fab{position:fixed;z-index:50;display:flex;gap:10px;transition:transform .35s;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bg);box-shadow:0 -1px 0 var(--line)}.fab .btn{flex:1}.fab .btn.o{display:inline-flex;flex:0 0 38%}.fab.hide{transform:translateY(110%)}
  footer{padding-bottom:110px}
 }
 @media(prefers-reduced-motion:reduce){*,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}#in{display:none}}
@@ -154,7 +154,7 @@ def head(t,d,r,og): return '''<!DOCTYPE html>
 '''%(h(t),h(d),h(t),h(d),h(src(og,1200)),r,CSS)
 def top(r,msg):
     b=r or './'
-    return '<header class="top"><div class="w"><a class="brand" href="%s" aria-label="RM Desarrollos, inicio">%s</a><nav><a href="%s#proyectos">Proyectos</a><a href="%s#modelo">Modelo 360</a><a href="%s#construidos">Construidos</a><a href="%s#brokers">Brokers</a><a href="#contacto">Contacto</a></nav><a class="btn" href="%s" target="_blank" rel="noopener">%sWhatsApp</a></div></header>'%(b,LOGO,r,r,r,r,h(wa(msg)),WAI)
+    return '<header class="top"><div class="w"><a class="brand" href="%s" aria-label="RM Desarrollos, inicio">%s</a><nav><a href="%s#proyectos">Proyectos</a><a href="%s#modelo">Modelo 360</a><a href="%s#construidos">Casos de éxito</a><a href="%s#brokers">Brokers</a><a href="#contacto">Contacto</a></nav><a class="btn" href="%s" target="_blank" rel="noopener">%sWhatsApp</a></div></header>'%(b,LOGO,r,r,r,r,h(wa(msg)),WAI)
 def foot(r,msg,q,js=''):
     return '''<footer><div class="w"><span>RM Desarrollos. %s</span><span>Imágenes ilustrativas. Sujeto a disponibilidad.</span><a href="%s../aviso-de-privacidad/">Aviso de privacidad</a></div></footer>
 <div class="fab"><a class="btn o" href="tel:%s">Llamar</a><a class="btn" href="%s" target="_blank" rel="noopener">%sWhatsApp</a></div>
@@ -187,7 +187,7 @@ def home():
     o.append('<section class="sec m3" id="modelo"><div class="w"><h2>Modelo 360</h2><p class="lead" style="margin-top:20px">Un solo equipo de principio a fin: desde producir materiales como el mármol Crema Maya hasta administrar las unidades como hotel.</p><div class="g"><div class="ring" aria-hidden="true"><svg viewBox="0 0 200 200">%s</svg><div id="rl">%s</div></div><div class="st">%s</div></div></div></section>'%(arcs,st[0],''.join('<button%s><span>%d</span>%s</button>'%(' class="on"' if i==0 else '',i+1,s) for i,s in enumerate(st))))
     o.append('<section class="sec"><div class="w ab"><div><h2>Convertimos sus sueños en inversión</h2><p class="lead">Nos enfocamos en la innovación y la calidad. En cada desarrollo buscamos la satisfacción de nuestros clientes y una inversión sólida.</p></div><div class="mv"><div><h3>Misión</h3><p>Desarrollar proyectos inmobiliarios que enriquezcan y satisfagan las necesidades de nuestros inversionistas en los lugares con más plusvalía de la península de Yucatán.</p></div><div><h3>Visión</h3><p>Ser reconocidos en el sector por nuestro compromiso con la planeación, la innovación y el diseño, adecuándonos a las necesidades del mercado y de nuestros clientes.</p></div></div></div></section>')
     C=[('Tanaj','FACHADA.jpeg'),('Kinish','20240322_115029-copia2-scaled.jpg'),('Catalina','catalina-1.jpg'),('Barlovento','barlovento.jpg'),('Departamentos Aurora','AURORA-FACHADA-01.jpg'),('Business Center','BUSINESS-CENTER_FACHADA-1.jpg')]
-    o.append('<section class="sec" id="construidos" style="padding-top:0"><div class="w"><h2>Lo que ya construimos</h2><div class="bl">'+''.join('<figure>%s<figcaption>%s</figcaption></figure>'%(img(RM+f,n,900),n) for n,f in C)+'</div><div class="bch"><p>Próximamente: nuestro proyecto Beachfront</p><a class="btn o" href="%s" target="_blank" rel="noopener">Quiero enterarme primero</a></div></div></section>'%h(wa('Hola, vi la página de RM Desarrollos y quiero enterarme del proyecto Beachfront.')))
+    o.append('<section class="sec" id="construidos" style="padding-top:0;scroll-margin-top:120px"><div class="w"><h2>Casos de éxito</h2><div class="bl">'+''.join('<figure>%s<figcaption>%s</figcaption></figure>'%(img(RM+f,n,900),n) for n,f in C)+'</div><div class="bch"><p>Próximamente: nuestro proyecto Beachfront</p><a class="btn o" href="%s" target="_blank" rel="noopener">Quiero enterarme primero</a></div></div></section>'%h(wa('Hola, vi la página de RM Desarrollos y quiero enterarme del proyecto Beachfront.')))
     o.append('<section class="sec brk" id="brokers"><div class="w"><h2>Venda con nosotros</h2><div><p>Si es broker o asesor inmobiliario, entre a su área para consultar la información de nuestros proyectos.</p><a class="btn" href="https://rmdesarrollos.com.mx/brokers/" target="_blank" rel="noopener">Entrar al área de brokers</a></div></div></section>')
     o.append(contact('Hablemos de su próximo proyecto')+'</main>')
     q=[dict(q='¿Qué le interesa?',k='Me interesa',o=['Departamento en Mérida','Propiedad en Tulum','Terreno en Tulum','Todavía no sé, quiero ver opciones']),dict(q='¿Para qué lo quiere?',k='Lo quiero para',o=['Vivir','Invertir','Rentar','Vivir e invertir']),dict(q='¿Cuándo quiere avanzar?',k='Quiero avanzar',o=['Ya, estoy listo','En 1 a 3 meses','Estoy comparando','Solo quiero información'])]
