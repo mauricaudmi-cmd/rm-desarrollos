@@ -38,7 +38,7 @@ a{color:inherit;text-decoration:none}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
-.hero .bg{position:absolute;inset:0;background:url('https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2-2048x1536.png?w=2000&quality=82') center/cover;transform:scale(1.35);animation:zoom 3.2s cubic-bezier(.12,.8,.2,1) forwards}
+.hero .bg{position:absolute;inset:0;background:url('https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2-2048x1536.png?w=1600&quality=80') center/cover;transform:scale(1.35);animation:zoom 3.2s cubic-bezier(.12,.8,.2,1) forwards}
 @keyframes zoom{to{transform:scale(1)}}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0D191688 0%,#0D191600 35%,#0D1916cc 78%,#0D1916 100%)}
 .hero .in{position:relative;z-index:2;padding-bottom:28px}
@@ -182,7 +182,24 @@ html.lock,html.lock body{overflow:hidden}
 #intro .tg{position:absolute;left:0;right:0;bottom:17%;text-align:center;font:600 clamp(14px,1.300vw,19px)/1 var(--w);letter-spacing:.6em;padding-left:.6em;text-transform:uppercase;color:#D6CBB2;opacity:0;transition:opacity .35s,letter-spacing .8s cubic-bezier(.2,.8,.2,1)}
 #intro .tg.on{opacity:1;letter-spacing:.34em}
 #intro .sk{position:absolute;right:14px;bottom:10px;min-height:44px;background:none;border:0;color:#e8e7e1aa;font:500 14px var(--w);padding:8px 12px;cursor:pointer}
-body:not(.ready) .hero .bg,body:not(.ready) .hero h1 span{animation-play-state:paused}
+body:not(.ready) .hero .bg i.on,body:not(.ready) .hero .bg,body:not(.ready) .hero h1 span{animation-play-state:paused}
+
+.hero .bg{background:none}.hero .bg i{position:absolute;inset:0;background:center/cover;opacity:0;transition:opacity 1.4s ease}.hero .bg i.on{opacity:1;animation:dr 9s linear both}
+@keyframes dr{from{transform:scale(1)}to{transform:scale(1.09)}}
+.rail a{position:relative}.rail a:after{content:"";position:absolute;left:0;top:-1px;height:3px;width:100%;background:var(--cenote);transform:scaleX(0);transform-origin:left}.rail a.on:after{animation:rl 5.5s linear forwards}@keyframes rl{to{transform:none}}.rail a.on b{color:var(--marmol)}
+@media(min-width:861px){.rail{padding-right:180px}}
+.proj{padding-bottom:clamp(40px,5vw,70px)}
+.fp{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:flex-end;background:var(--selva)}
+.fp .im{position:absolute;inset:0}.fp .im img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 2.2s cubic-bezier(.15,.75,.2,1)}.fp.in .im img{transform:none}
+.fp:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0D191633 0%,#0D191600 30%,#0D1916b8 66%,#0D1916f2 100%)}
+.fp .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(96px,8vh,110px)}
+.fp h3{font-size:clamp(64px,11.500vw,200px);overflow:hidden;padding-top:.09em}.fp h3 span{display:block;transform:translateY(105%);transition:transform .95s cubic-bezier(.2,.8,.2,1) .12s}.fp.in h3 span{transform:none}
+.fp .kick{margin-bottom:8px;font-size:17px}.fp .tx{max-width:600px;font-size:clamp(17px,1.400vw,20px);margin:18px 0 16px}
+.fp ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:22px;font-weight:600;color:var(--marmol)}.fp .ac{display:flex;flex-wrap:wrap;gap:12px}
+.fp .btn.line{background:#0D191666}.full .nt{position:relative;z-index:3;background:var(--selva);padding:16px clamp(18px,4vw,48px);font-size:14px;color:#e8e7e1aa}
+.card img{filter:none}
+@media(max-width:860px){.fp .im{bottom:34%}.fp:after{background:linear-gradient(180deg,#0D191633 0%,#0D191600 26%,#0D1916 62%)}.fp .btn{flex:1 1 100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.fp h3 span,.fp .im img{transform:none}.rail a:after{display:none}}
 </style>
 </head>
 <body>
@@ -211,7 +228,7 @@ body:not(.ready) .hero .bg,body:not(.ready) .hero h1 span{animation-play-state:p
 
 <main>
 <div class="hero">
-  <div class="bg" role="img" aria-label="María Tulum, render del proyecto"></div>
+  <div class="bg" aria-hidden="true"><i data-s="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA-FRONTAL.png?w=1600&quality=80"></i><i data-s="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg?w=1600&quality=80"></i><i class="on" data-s="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2-2048x1536.png?w=1600&quality=80" style="background-image:url('https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2-2048x1536.png?w=1600&quality=80')"></i><i data-s="https://lulasanctuary.com/_next/image?url=%2Fimages%2Famenities%2F01-casa-club-trasera.jpg&amp;w=1920&amp;q=75"></i></div>
   <div class="wrap in">
     <h1 class="cond"><span>RM es</span><span>tu hogar</span></h1>
     <div class="sub">
@@ -220,10 +237,10 @@ body:not(.ready) .hero .bg,body:not(.ready) .hero h1 span{animation-play-state:p
     </div>
   </div>
   <div class="rail">
-    <a href="../mina/" data-p="0"><small>Mérida · Temozón</small><b>M.I.N.A</b></a>
-    <a href="../parque-tixpehual/" data-p="1"><small>Mérida</small><b>Parque Tixpehual</b></a>
-    <a href="../maria-tulum/" data-p="2"><small>Tulum</small><b>María Tulum</b></a>
-    <a href="../lula-sanctuary/" data-p="3"><small>Tulum</small><b>Lula Sanctuary</b></a>
+    <a href="mina/" data-p="0"><small>Mérida · Temozón</small><b>M.I.N.A</b></a>
+    <a href="parque-tixpehual/" data-p="1"><small>Mérida</small><b>Parque Tixpehual</b></a>
+    <a href="maria-tulum/" data-p="2"><small>Tulum</small><b>María Tulum</b></a>
+    <a href="lula-sanctuary/" data-p="3"><small>Tulum</small><b>Lula Sanctuary</b></a>
   </div>
 </div>
 
@@ -250,54 +267,10 @@ body:not(.ready) .hero .bg,body:not(.ready) .hero h1 span{animation-play-state:p
   <div class="wrap">
     <div class="kick">Proyectos en desarrollo</div>
     <h2 class="cond">Proyectos<br>en venta</h2>
-    <div class="pj">
-      <div class="list" id="list">
-        <div class="row on" data-i="0">
-          <button class="hd"><h3>M.I.N.A</h3><span class="loc">Temozón Centro, Mérida</span></button>
-          <div class="body"><div>
-            <img class="mob" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA-FRONTAL.png" alt="Fachada de M.I.N.A" loading="lazy">
-            <p>76 departamentos en cuatro niveles, con locales comerciales en planta baja, coworking, terraza multiusos y alberca en la azotea.</p>
-            <ul><li>Tipo A · 39 m²</li><li>Tipo B · 44 m²</li><li>Tipo C · 65 m²</li><li>Cowork</li><li>Alberca</li><li>Carga para autos eléctricos</li></ul>
-            <a class="go" href="../mina/">Ver M.I.N.A</a>
-          </div></div>
-        </div>
-        <div class="row" data-i="1">
-          <button class="hd"><h3>Parque Tixpehual</h3><span class="loc">Mérida</span></button>
-          <div class="body"><div>
-            <img class="mob" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg" alt="Parque Tixpehual" loading="lazy">
-            <p>Proyecto en venta en Mérida. Escríbanos y le mandamos la información disponible.</p>
-            <a class="go" href="../parque-tixpehual/">Ver Parque Tixpehual</a>
-          </div></div>
-        </div>
-        <div class="row" data-i="2">
-          <button class="hd"><h3>María Tulum</h3><span class="loc">Tulum</span></button>
-          <div class="body"><div>
-            <img class="mob" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2-2048x1536.png?w=2000&quality=82" alt="María Tulum" loading="lazy">
-            <p>Desarrollo en venta en Tulum, pensado para quien busca vivir o invertir en la Riviera Maya.</p>
-            <a class="go" href="../maria-tulum/">Ver María Tulum</a>
-          </div></div>
-        </div>
-        <div class="row" data-i="3">
-          <button class="hd"><h3>Lula Sanctuary</h3><span class="loc">Francisco Uh May, Tulum</span></button>
-          <div class="body"><div>
-            <img class="mob" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/CONJUNTO_VISTA-PAJARO-03-scaled.jpg" alt="Vista aérea de Lula Sanctuary" loading="lazy">
-            <p>Terrenos residenciales dentro de un santuario natural, con casa club, albercas, cancha de pádel, centro holístico y mercado orgánico.</p>
-            <ul><li>Terrenos residenciales</li><li>Casa club</li><li>Pádel</li><li>Temazcal</li><li>Parques privados</li></ul>
-            <a class="go" href="../lula-sanctuary/">Ver Lula Sanctuary</a>
-          </div></div>
-        </div>
-      </div>
-      <div class="stage" aria-hidden="true">
-        <img class="on" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA-FRONTAL.png" alt="">
-        <img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg" alt="">
-        <img src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2-2048x1536.png?w=2000&quality=82" alt="">
-        <img src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/CONJUNTO_VISTA-PAJARO-03-scaled.jpg" alt="">
-        <span class="tag" id="tag">M.I.N.A</span>
-      </div>
     </div>
-    <p class="note">Imágenes de los proyectos con fines ilustrativos.</p>
-  </div>
 </section>
+<div class="full"><article class="fp"><div class="im"><img loading="lazy" decoding="async" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA-FRONTAL.png?w=1600&quality=80" alt="M.I.N.A"></div><div class="wrap"><p class="kick">Temozón Centro, Mérida</p><h3 class="cond"><span>M.I.N.A</span></h3><p class="tx">76 departamentos en cuatro niveles, con locales comerciales en planta baja, coworking y alberca en la azotea.</p><ul><li>39 m²</li><li>44 m²</li><li>65 m²</li><li>Coworking</li><li>Alberca</li><li>Carga para autos eléctricos</li></ul><div class="ac"><a class="btn" href="mina/">Ver proyecto</a><a class="btn line" target="_blank" rel="noopener" href="https://wa.me/529993154340?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20RM%20Desarrollos%20y%20quiero%20informaci%C3%B3n%20de%20M.I.N.A%20en%20Temoz%C3%B3n.">Preguntar por WhatsApp</a></div></div></article><article class="fp"><div class="im"><img loading="lazy" decoding="async" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/TIXPEHUAL-01.jpg?w=1600&quality=80" alt="Parque Tixpehual"></div><div class="wrap"><p class="kick">Mérida</p><h3 class="cond"><span>Parque Tixpehual</span></h3><p class="tx">Proyecto en venta en Mérida. Escríbanos y le mandamos la información disponible.</p><div class="ac"><a class="btn" href="parque-tixpehual/">Ver proyecto</a><a class="btn line" target="_blank" rel="noopener" href="https://wa.me/529993154340?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20RM%20Desarrollos%20y%20quiero%20informaci%C3%B3n%20de%20Parque%20Tixpehual.">Preguntar por WhatsApp</a></div></div></article><article class="fp"><div class="im"><img loading="lazy" decoding="async" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/AEREA-2-2048x1536.png?w=1600&quality=80" alt="María Tulum"></div><div class="wrap"><p class="kick">Tulum</p><h3 class="cond"><span>María Tulum</span></h3><p class="tx">Desarrollo en venta en Tulum, pensado para quien busca vivir o invertir en la Riviera Maya.</p><div class="ac"><a class="btn" href="maria-tulum/">Ver proyecto</a><a class="btn line" target="_blank" rel="noopener" href="https://wa.me/529993154340?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20RM%20Desarrollos%20y%20quiero%20informaci%C3%B3n%20de%20Mar%C3%ADa%20Tulum.">Preguntar por WhatsApp</a></div></div></article><article class="fp"><div class="im"><img loading="lazy" decoding="async" src="https://lulasanctuary.com/_next/image?url=%2Fimages%2Famenities%2F01-casa-club-trasera.jpg&amp;w=1920&amp;q=75" alt="Lula Sanctuary"></div><div class="wrap"><p class="kick">Francisco Uh May, Tulum</p><h3 class="cond"><span>Lula Sanctuary</span></h3><p class="tx">Terrenos residenciales dentro de un santuario natural, con casa club, albercas, cancha de pádel y centro holístico.</p><ul><li>Terrenos residenciales</li><li>Casa club</li><li>Pádel</li><li>Temazcal</li><li>Parques privados</li></ul><div class="ac"><a class="btn" href="lula-sanctuary/">Ver proyecto</a><a class="btn line" target="_blank" rel="noopener" href="https://wa.me/529993154340?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20RM%20Desarrollos%20y%20quiero%20informaci%C3%B3n%20de%20Lula%20Sanctuary.">Preguntar por WhatsApp</a></div></div></article><p class="nt">Imágenes de los proyectos con fines ilustrativos.</p></div>
+
 
 <section class="m360" id="modelo">
   <div class="wrap">
@@ -320,12 +293,12 @@ body:not(.ready) .hero .bg,body:not(.ready) .hero h1 span{animation-play-state:p
 <section class="casos" id="casos" style="padding-bottom:70px">
   <div class="wrap"><div class="kick">Lo que ya construimos</div><h2 class="cond">Casos de éxito</h2></div>
   <div class="scroll" style="margin-top:34px">
-    <div class="card"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA.jpeg" alt="Tanaj"><b>Tanaj</b></div>
-    <div class="card"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/20240322_115029-copia2-scaled.jpg" alt="Kinish"><b>Kinish</b></div>
-    <div class="card"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/AURORA-FACHADA-01.jpg" alt="Departamentos Aurora"><b>Departamentos Aurora</b></div>
-    <div class="card"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/catalina-1.jpg" alt="Catalina"><b>Catalina</b></div>
-    <div class="card"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/BUSINESS-CENTER_FACHADA-1.jpg" alt="Business Center"><b>Business Center</b></div>
-    <div class="card"><img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/barlovento.jpg" alt="Barlovento"><b>Barlovento</b></div>
+    <div class="card"><img loading="lazy" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/FACHADA.jpeg?w=1600&quality=80" alt="Tanaj"><b>Tanaj</b></div>
+    <div class="card"><img loading="lazy" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/20240322_115029-copia2-scaled.jpg?w=1600&quality=80" alt="Kinish"><b>Kinish</b></div>
+    <div class="card"><img loading="lazy" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/AURORA-FACHADA-01.jpg?w=1600&quality=80" alt="Departamentos Aurora"><b>Departamentos Aurora</b></div>
+    <div class="card"><img loading="lazy" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/catalina-1.jpg?w=1600&quality=80" alt="Catalina"><b>Catalina</b></div>
+    <div class="card"><img loading="lazy" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/BUSINESS-CENTER_FACHADA-1.jpg?w=1600&quality=80" alt="Business Center"><b>Business Center</b></div>
+    <div class="card"><img loading="lazy" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/barlovento.jpg?w=1600&quality=80" alt="Barlovento"><b>Barlovento</b></div>
   </div>
   <div class="beach"><div><span>Próximamente</span><br><b>Nuestro proyecto Beachfront</b></div><a class="btn line" href="#contacto">Quiero enterarme primero</a></div>
 </section>
@@ -338,7 +311,7 @@ body:not(.ready) .hero .bg,body:not(.ready) .hero h1 span{animation-play-state:p
       <p>Si es broker o asesor inmobiliario, entre a su área para consultar la información de nuestros proyectos.</p>
       <a class="btn" href="https://rmdesarrollos.com.mx/brokers/" target="_blank" rel="noopener">Entrar al área de brokers</a>
     </div>
-    <img loading="lazy" src="https://rmdesarrollos.com.mx/wp-content/uploads/2024/09/BUSINESS-CENTER_FACHADA-1.jpg" alt="Business Center">
+    <img loading="lazy" src="https://i0.wp.com/rmdesarrollos.com.mx/wp-content/uploads/2024/09/BUSINESS-CENTER_FACHADA-1.jpg?w=1600&quality=80" alt="Business Center">
   </div>
 </section>
 
@@ -368,12 +341,12 @@ const WA='529993154340';
 const BASE='Hola, vi la página de RM Desarrollos y quiero información.';
 document.getElementById('fab').href='https://wa.me/'+WA+'?text='+encodeURIComponent(BASE);
 
-/* proyectos */
-const rows=[...document.querySelectorAll('.row')],imgs=[...document.querySelectorAll('.stage img')],tag=document.getElementById('tag');
-const names=['M.I.N.A','Parque Tixpehual','María Tulum','Lula Sanctuary'];
-function setP(i){rows.forEach((r,k)=>r.classList.toggle('on',k==i));imgs.forEach((m,k)=>m.classList.toggle('on',k==i));tag.textContent=names[i]}
-rows.forEach((r,i)=>{r.querySelector('.hd').addEventListener('click',()=>setP(i));if(matchMedia('(hover:hover)').matches)r.addEventListener('mouseenter',()=>setP(i))});
-document.querySelectorAll('.rail a').forEach(a=>a.addEventListener('click',()=>setP(+a.dataset.p)));
+/* portada y proyectos */
+(function(){const bg=[...document.querySelectorAll('.hero .bg i')],rl=[...document.querySelectorAll('.rail a')];let c=2;
+const go=i=>{const e=bg[i],p=()=>{c=i;bg.forEach((x,k)=>x.classList.toggle('on',k==i));rl.forEach((x,k)=>x.classList.toggle('on',k==i))};if(e.style.backgroundImage)return p();const m=new Image();m.onload=()=>{e.style.backgroundImage='url("'+e.dataset.s+'")';p()};m.src=e.dataset.s};
+const run=()=>{rl[2].classList.add('on');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!document.hidden&&scrollY<innerHeight)go((c+1)%4)},5500)};
+const w=setInterval(()=>{if(document.body.classList.contains('ready')){clearInterval(w);run()}},200);
+const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}}),{threshold:.3});document.querySelectorAll('.fp').forEach(x=>o.observe(x))})();
 
 /* quiz */
 const Q=[

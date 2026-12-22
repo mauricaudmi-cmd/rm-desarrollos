@@ -98,7 +98,7 @@ export function play(el,done){
   try{I=create(cv,el.dataset.svg)}catch(e){return done()}
   let dpr=Math.min(devicePixelRatio||1,1.750,Math.sqrt(1.9e6/(innerWidth*innerHeight)));const rs=()=>I.size(innerWidth,innerHeight,dpr);rs();addEventListener('resize',()=>over||rs());
   I.draw(1);window.__I=I;if(window.__still)return;
-  let c=I.cost();for(let i=0;i<3&&c>13&&dpr>.5;i++){dpr=Math.max(.5,dpr*Math.max(.6,Math.sqrt(12/c)));rs();I.draw(1);c=I.cost()}I.draw(0);window.__q=[dpr,c];
+  let c=I.cost();for(let i=0;i<3&&c>10&&dpr>.5;i++){dpr=Math.max(.5,dpr*Math.max(.6,Math.sqrt(9/c)));rs();I.draw(1);c=I.cost()}I.draw(0);window.__q=[dpr,c];
   let t0=0,n=0,last=0,slow=0;
   const f=now=>{if(over)return;if(!t0)t0=now;const t=(now-t0)/1000;if(n++>3&&now-last>34&&t<2.4&&++slow>=5&&dpr>.5){slow=0;dpr=Math.max(.5,dpr*.75);rs()}last=now;
     I.draw(Math.min(t,I.END));tg.classList.toggle('on',t>1.850&&t<I.HOLD+.05);
