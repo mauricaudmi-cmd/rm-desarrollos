@@ -92,7 +92,7 @@ for p in PR:
     q=fast(q)
     for x in ['logo.svg','favicon.svg','aviso-de-privacidad/']: q=q.replace('"../%s"'%x,'"../../%s"'%x)
     q=q.replace('</style>',"""
-.hero .in{width:100%;padding-inline:clamp(18px,4vw,48px)}.hero h1{font-size:clamp(60px,min(13vw,21vh),180px);padding-bottom:.06em}.hero h1 span:nth-child(2){font-size:%s;margin-top:.12em}
+.hero .in{width:100%%;padding-inline:clamp(18px,4vw,48px)}.hero h1{font-size:clamp(60px,min(13vw,21vh),180px);padding-bottom:.06em}.hero h1 span:nth-child(2){font-size:%s;margin-top:.12em}
 @media(min-width:761px){.hero:after{background:linear-gradient(180deg,#0D191699 0%%,#0D191611 26%%,#0D191699 66%%,#0D1916 100%%)}}
 </style>"""%('.52em' if p[0]=='mina' else '1em'),1)
     os.makedirs(O+p[0],exist_ok=True);open(O+p[0]+'/index.html','w',encoding='utf-8').write(q)
