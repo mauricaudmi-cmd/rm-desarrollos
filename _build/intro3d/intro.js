@@ -64,8 +64,8 @@ export function create(canvas,svg){
   let comp,bloom,dist=30,asp=1;
   function size(w,h,dpr){R.setPixelRatio(dpr);R.setSize(w,h,false);asp=w/h;cam.aspect=asp;
     const f=Math.tan(19*Math.PI/180);dist=Math.max(21.200*(asp<1?1.140:1.480)/2/(f*asp),15);
-    if(!comp){comp=new EffectComposer(R,new WebGLRenderTarget(w*dpr,h*dpr,{type:HalfFloatType,samples:4}));comp.addPass(new RenderPass(S,cam));bloom=new UnrealBloomPass(new Vector2(w/2,h/2),.5,.65,.82);comp.addPass(bloom);comp.addPass(new OutputPass())}
-    comp.setPixelRatio(dpr);comp.setSize(w,h)}
+    if(!comp){comp=new EffectComposer(R,new WebGLRenderTarget(w*dpr,h*dpr,{type:HalfFloatType,samples:2}));comp.addPass(new RenderPass(S,cam));bloom=new UnrealBloomPass(new Vector2(w/2,h/2),.5,.65,.82);comp.addPass(bloom);comp.addPass(new OutputPass())}
+    comp.setPixelRatio(dpr);comp.setSize(w,h);bloom.setSize(w*dpr*.5,h*dpr*.5)}
 
   const gapX=1.930,midY=3.850,roll=-Math.atan2(45.5,76.2);
   function draw(t){
@@ -89,16 +89,18 @@ export function create(canvas,svg){
     cam.rotateZ(roll*inOut(seg(t,HOLD+.05,END-.2))+mix(-.07,0,o));
     cam.fov=mix(38,82,d);cam.updateProjectionMatrix();bloom.strength=.5+d*.5;
     comp.render()}
-  return{size,draw,END,HOLD,dispose(){R.dispose();R.forceContextLoss()}}
+  const px=new Uint8Array(4),gl=R.getContext();const cost=()=>{const a=performance.now();for(let i=0;i<3;i++){draw(.5+i*.6);gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px)}return(performance.now()-a)/3};
+  return{cost,size,draw,END,HOLD,dispose(){R.dispose();R.forceContextLoss()}}
 }
 export function play(el,done){
   const cv=el.querySelector('canvas'),tg=el.querySelector('.tg');let I,raf,over=0;
   const fin=()=>{if(over)return;over=1;cancelAnimationFrame(raf);done();setTimeout(()=>{try{I.dispose()}catch(e){}},500)};
   try{I=create(cv,el.dataset.svg)}catch(e){return done()}
-  let dpr=Math.min(devicePixelRatio||1,innerWidth<800?1.750:1.500);const rs=()=>I.size(innerWidth,innerHeight,dpr);rs();addEventListener('resize',()=>over||rs());
-  I.draw(1);I.draw(0);window.__I=I;if(window.__still)return;
+  let dpr=Math.min(devicePixelRatio||1,1.750,Math.sqrt(1.9e6/(innerWidth*innerHeight)));const rs=()=>I.size(innerWidth,innerHeight,dpr);rs();addEventListener('resize',()=>over||rs());
+  I.draw(1);window.__I=I;if(window.__still)return;
+  let c=I.cost();for(let i=0;i<3&&c>13&&dpr>.5;i++){dpr=Math.max(.5,dpr*Math.max(.6,Math.sqrt(12/c)));rs();I.draw(1);c=I.cost()}I.draw(0);window.__q=[dpr,c];
   let t0=0,n=0,last=0,slow=0;
-  const f=now=>{if(over)return;if(!t0)t0=now;const t=(now-t0)/1000;if(n++>3&&now-last>30&&t<2.4&&++slow==8&&dpr>1){dpr=1;rs()}last=now;
+  const f=now=>{if(over)return;if(!t0)t0=now;const t=(now-t0)/1000;if(n++>3&&now-last>34&&t<2.4&&++slow>=5&&dpr>.5){slow=0;dpr=Math.max(.5,dpr*.75);rs()}last=now;
     I.draw(Math.min(t,I.END));tg.classList.toggle('on',t>1.850&&t<I.HOLD+.05);
     if(t>I.END-.28)el.classList.add('out');if(t>=I.END)return fin();raf=requestAnimationFrame(f)};
   raf=requestAnimationFrame(f);return fin

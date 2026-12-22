@@ -195,7 +195,7 @@ body:not(.ready) .hero .bg,body:not(.ready) .hero h1 span{animation-play-state:p
  if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.remove();ready();return}
  h.classList.add('lock');
  var wait=setTimeout(function(){if(!ok)gone()},4500);
- var s=d.createElement('script');s.src='intro3d.js';s.onerror=gone;
+ var s=d.createElement('script');s.src='intro3d.js?v=2';s.onerror=gone;
  s.onload=function(){if(ok)return;ok=1;clearTimeout(wait);skip=RMIntro.play(el,gone);setTimeout(ready,2950)};
  d.head.appendChild(s);
  el.addEventListener('click',function(){skip?skip():gone()});

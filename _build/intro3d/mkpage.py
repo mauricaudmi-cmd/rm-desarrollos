@@ -11,7 +11,7 @@ new='''<div id="intro" data-svg="%s"><canvas></canvas><div class="tg">Mérida ·
  if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.remove();ready();return}
  h.classList.add('lock');
  var wait=setTimeout(function(){if(!ok)gone()},4500);
- var s=d.createElement('script');s.src='intro3d.js';s.onerror=gone;
+ var s=d.createElement('script');s.src='intro3d.js?v=2';s.onerror=gone;
  s.onload=function(){if(ok)return;ok=1;clearTimeout(wait);skip=RMIntro.play(el,gone);setTimeout(ready,2950)};
  d.head.appendChild(s);
  el.addEventListener('click',function(){skip?skip():gone()});
@@ -34,4 +34,4 @@ s=s.replace('transform:scale(1.08);animation:zoom 16s ease-out forwards','transf
 s=re.sub(r'https://(rmdesarrollos\.com\.mx/wp-content/uploads/2024/09/)AEREA-2\.png',r'https://i0.wp.com/\1AEREA-2-2048x1536.png?w=2000&quality=82',s)
 for x in ['logo.svg','favicon.svg','mina/','parque-tixpehual/','maria-tulum/','lula-sanctuary/','aviso-de-privacidad/']:
     s=s.replace('href="%s"'%x,'href="../%s"'%x).replace('src="%s"'%x,'src="../%s"'%x)
-open(O+'index.html','w',encoding='utf-8').write(s);shutil.copy('intro3d.js',O)
+open(O+'index.html','w',encoding='utf-8').write(s);shutil.copy('intro3d.js?v=2',O)
