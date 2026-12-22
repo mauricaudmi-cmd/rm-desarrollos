@@ -70,7 +70,7 @@ rep('</style>',"""
 .fp ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:22px;font-weight:600;color:var(--marmol)}.fp .ac{display:flex;flex-wrap:wrap;gap:12px}
 .fp .btn.line{background:#0D191666}.full .nt{position:relative;z-index:3;background:var(--selva);padding:16px clamp(18px,4vw,48px);font-size:14px;color:#e8e7e1aa}
 .card img{filter:none}
-@media(max-width:860px){.fp .im{bottom:34%}.fp:after{background:linear-gradient(180deg,#0D191633 0%,#0D191600 26%,#0D1916 62%)}.fp .btn{flex:1 1 100%;justify-content:center}}
+@media(max-width:860px){.rail{padding-bottom:84px}.fp .im{bottom:34%}.fp:after{background:linear-gradient(180deg,#0D191633 0%,#0D191600 26%,#0D1916 62%)}.fp .btn{flex:1 1 100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.fp h3 span,.fp .im img{transform:none}.rail a:after{display:none}}
 </style>""")
 a=s.index('/* proyectos */\nconst rows');b=s.index('/* quiz */',a)
