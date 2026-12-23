@@ -107,7 +107,7 @@ collections:
         fields:
           - {label: Pregunta, name: pregunta, widget: string}
           - {label: Respuesta, name: respuesta, widget: text}
-      - label: "Cotizador (4 preguntas)"
+      - label: "Cotizador (3 preguntas)"
         name: cotizador
         widget: list
         fields:

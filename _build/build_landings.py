@@ -185,7 +185,7 @@ def build(p):
     o.append(''.join('<details><summary>%s</summary><p>%s</p></details>' % (h(q), h(a)) for q, a in faq))
     o.append('</div></section>')
     # quiz
-    o.append('<section class="quizs"><div class="wrap"><div class="kick">Cuatro preguntas</div><h2 class="cond" style="font-size:clamp(38px,5.5vw,76px)">Le armamos<br>su mensaje</h2><div id="quiz"></div>')
+    o.append('<section class="quizs"><div class="wrap"><div class="kick">Tres preguntas</div><h2 class="cond" style="font-size:clamp(38px,5.5vw,76px)">Le armamos<br>su mensaje</h2><div id="quiz"></div>')
     if p['link']:
         o.append('<p style="margin-top:34px"><a href="%s" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--marmol)">%s</a></p>' % (h(p['link'][1]), h(p['link'][0])))
     o.append('</div></section>')
@@ -213,7 +213,8 @@ function draw(){
   const bk=document.getElementById('bk');if(bk)bk.onclick=()=>{step--;draw()};
 }
 draw();
-document.getElementById('sh').onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent('Mire este proyecto de RM Desarrollos: '+location.href.split('?')[0]),'_blank');\nconst fab=document.querySelector('.fab'),cta=document.querySelector('.hero .cta');
+document.getElementById('sh').onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent('Mire este proyecto de RM Desarrollos: '+location.href.split('?')[0]),'_blank');
+const fab=document.querySelector('.fab'),cta=document.querySelector('.hero .cta');
 if('IntersectionObserver' in window){new IntersectionObserver(e=>fab.classList.toggle('hide',e[0].isIntersecting),{threshold:.2}).observe(cta)}
 </script></body></html>""")
     return ''.join(o)

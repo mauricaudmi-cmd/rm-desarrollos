@@ -71,16 +71,6 @@
    ]
   },
   {
-   "pregunta": "¿Qué presupuesto tiene en mente?",
-   "prefijo": "Presupuesto aproximado",
-   "opciones": [
-    "Menos de $2 millones",
-    "De $2 a $4 millones",
-    "Más de $4 millones",
-    "Prefiero verlo con un asesor"
-   ]
-  },
-  {
    "pregunta": "¿Cuándo quiere avanzar?",
    "prefijo": "Quiero avanzar",
    "opciones": [
